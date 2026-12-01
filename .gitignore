@@ -1,0 +1,18 @@
+# CLion / JetBrains
+.idea/
+cmake-build-*/
+
+# CMake
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Compiled objects
+*.o
+*.obj
+*.so
+*.a
+*.dll
+*.exe
