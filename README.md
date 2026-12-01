@@ -8,7 +8,7 @@ This repository accompanies my three-part blog series:
 |------|--------|------|
 | **Part 1** | Terrain reconstruction from DTED, B-spline fitting, quaternion camera | [FlyOver: Part 1](https://medium.com/p/ec66491c0623) |
 | **Part 2** | HDR environment mapping, Reinhard tonemapping, texturing, water, aircraft | [FlyOver: Part 2](https://medium.com/p/512fdde1f314) |
-| **Part 3** | Procedural volumetric clouds, ray marching, rain particle system | [FlyOver: Part 3](https://medium.com/@Ksatese) |
+| **Part 3** | Procedural volumetric clouds, ray marching, rain particle system | [FlyOver: Part 3]([https://medium.com/@Ksatese](https://medium.com/@Ksatese/flyover-part-3-3f9f77f95e64)) |
 
 Screenshots and video demos of every feature are in the posts.
 
